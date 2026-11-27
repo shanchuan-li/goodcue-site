@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goodcue — find the right conversations, reply like a human</title>
+  <meta name="description" content="Goodcue helps small businesses find public Reddit discussions where they can genuinely help, and drafts replies that a human reviews and posts. It never posts automatically.">
+  <style>
+    :root {
+      --bg: #fbfaf7; --fg: #1c1b19; --muted: #5f5b53; --line: #e6e2da;
+      --accent: #2f6b4f; --accent-soft: #e8f1ec; --warn-soft: #f6efe4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #151513; --fg: #ecebe7; --muted: #a7a399; --line: #2c2b28;
+              --accent: #7cc4a0; --accent-soft: #1d2b24; --warn-soft: #2a241b; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg);
+           font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-weight: 700; letter-spacing: -0.01em; font-size: 20px; }
+    .logo span { color: var(--accent); }
+    .pill { font-size: 13px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+    h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; margin: 40px 0 16px; }
+    h2 { font-size: 22px; margin: 56px 0 12px; letter-spacing: -0.01em; }
+    p.lead { font-size: 19px; color: var(--muted); margin: 0 0 8px; }
+    ol.steps { list-style: none; padding: 0; margin: 20px 0 0; counter-reset: s; }
+    ol.steps li { counter-increment: s; position: relative; padding: 14px 0 14px 48px; border-top: 1px solid var(--line); }
+    ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 14px; width: 30px; height: 30px;
+      border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700;
+      display: grid; place-items: center; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+    .card { border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+    .card.do { background: var(--accent-soft); border-color: transparent; }
+    .card.dont { background: var(--warn-soft); border-color: transparent; }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin: 4px 0; }
+    ul.plain { padding-left: 18px; }
+    ul.plain li { margin: 6px 0; }
+    a { color: var(--accent); }
+    .contact { margin-top: 16px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; }
+    footer { margin: 72px 0 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">good<span>cue</span></div>
+      <div class="pill">Pre-launch · private pilot</div>
+    </header>
+
+    <main>
+      <h1>Find the conversations where you can genuinely help.</h1>
+      <p class="lead">Goodcue helps small-business owners discover public Reddit discussions related to their expertise,
+        understand each community's rules, and prepare a thoughtful reply. A human reviews, edits and posts every reply.</p>
+
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Choose your communities.</strong> You pick a small number of public subreddits relevant to your field.</li>
+        <li><strong>See what's worth your time.</strong> Goodcue reads new public posts in only those subreddits and ranks them by relevance and by whether someone is asking for help.</li>
+        <li><strong>Know the rules first.</strong> Each community's rules are summarised, and Goodcue warns you where self-promotion is restricted.</li>
+        <li><strong>Reply yourself.</strong> Goodcue drafts a reply for posts you choose. You edit it, then post it from your own account on reddit.com.</li>
+      </ol>
+
+      <h2>What Goodcue does, and what it never does</h2>
+      <div class="grid">
+        <div class="card do">
+          <h3>Does</h3>
+          <ul>
+            <li>Reads public posts, read-only, in subreddits you select</li>
+            <li>Ranks discussions and explains why each one surfaced</li>
+            <li>Flags community rules and missing affiliation disclosure</li>
+            <li>Drafts replies for a human to review</li>
+            <li>Links back to the original thread on Reddit</li>
+          </ul>
+        </div>
+        <div class="card dont">
+          <h3>Never does</h3>
+          <ul>
+            <li>Post, comment, vote or send messages for you</li>
+            <li>Bulk outreach or cross-posting similar content</li>
+            <li>Profile users or infer sensitive traits</li>
+            <li>Store usernames or author information</li>
+            <li>Resell Reddit content or use it to train AI models</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Data &amp; privacy</h2>
+      <ul class="plain">
+        <li><strong>Authorized access only.</strong> Goodcue will connect to Reddit only through Reddit's official Data API once access is approved, within its rate limits and terms.</li>
+        <li><strong>Minimal data.</strong> Only what's needed to show a post: its title, text, subreddit, timestamps and a link. No author information.</li>
+        <li><strong>Short retention.</strong> Stored Reddit content is deleted within 48 hours, and content deleted on Reddit is removed.</li>
+        <li><strong>Your own AI provider.</strong> Scoring and drafting use an LLM provider and API key you configure. Content is sent for inference only, never for training.</li>
+        <li><strong>Your data, your control.</strong> API keys are encrypted at rest, and you can delete your account and all associated data at any time.</li>
+      </ul>
+
+      <h2>Status</h2>
+      <p>Goodcue is an independent, pre-revenue project in development, with a small invited pilot planned.
+        It is not yet connected to any live Reddit data.</p>
+
+      <h2>Contact</h2>
+      <div class="contact">
+        Questions, pilot interest or policy concerns: <a href="mailto:goodcue.app@gmail.com">goodcue.app@gmail.com</a>
+      </div>
+    </main>
+
+    <footer>
+      © 2026 Goodcue. Goodcue is an independent project and is not affiliated with, endorsed by, or sponsored by Reddit, Inc.
+      "Reddit" is a trademark of Reddit, Inc.
+    </footer>
+  </div>
+</body>
+</html>
