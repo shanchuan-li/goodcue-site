@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>.ring{stroke:#2f6b4f}@media (prefers-color-scheme: dark){.ring{stroke:#7cc4a0}}</style>
+  <path class="ring" fill="none" stroke-width="7" stroke-linejoin="round" d="M32 8a22 22 0 1 1-12.6 40L9 54l3.6-11.6A22 22 0 0 1 32 8z"/>
+  <circle cx="32" cy="30" r="7.5" fill="#f2b134"/>
+</svg>
