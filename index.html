@@ -45,6 +45,11 @@
     ul.plain li { margin: 6px 0; }
     a { color: var(--accent); }
     .contact { margin-top: 16px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; }
+    .soon { font-size: 12px; font-weight: 600; vertical-align: middle; margin-left: 8px; padding: 2px 9px;
+            border-radius: 999px; background: var(--warn-soft); color: var(--muted); letter-spacing: 0; }
+    .prompt { margin: 16px 0 4px; padding: 14px 18px; border-radius: 12px; background: var(--accent-soft);
+              font-style: italic; }
+    .prompt::before { content: "You → your agent: "; font-style: normal; font-weight: 600; color: var(--accent); }
     footer { margin: 72px 0 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
   </style>
 </head>
@@ -74,6 +79,18 @@
         <li><strong>Reply yourself.</strong> Goodcue drafts a reply for posts you choose. You edit it, then post it from your own account on reddit.com.</li>
       </ol>
 
+      <h2>Works with your own AI agent <span class="soon">Coming soon</span></h2>
+      <p>Goodcue is being built agent-native. Through an <strong>MCP server</strong>, the AI assistant or agent you
+        already use will be able to connect to Goodcue directly, with no copy-pasting from a dashboard.</p>
+      <div class="prompt">Check Goodcue for conversations worth replying to today, and draft replies for the top two.</div>
+      <ul class="plain">
+        <li><strong>Find:</strong> your agent reads ranked conversations with the reason each one surfaced, plus the community's rules and limits.</li>
+        <li><strong>Write:</strong> it drafts with its own model, then runs Goodcue's checks for promotion, links, disclosure and repetition.</li>
+        <li><strong>Manage:</strong> it can save, dismiss or mark threads as replied, and adjust what you monitor.</li>
+        <li><strong>You still post.</strong> There is no posting tool. Your agent drafts, and you publish on the original site.</li>
+        <li><strong>Scoped access:</strong> revocable tokens, read-only or read-write. Post content is passed to your agent marked as untrusted.</li>
+      </ul>
+
       <h2>What Goodcue does, and what it never does</h2>
       <div class="grid">
         <div class="card do">
@@ -83,13 +100,14 @@
             <li>Ranks discussions and explains why each one surfaced</li>
             <li>Flags community rules and missing affiliation disclosure</li>
             <li>Drafts replies for a human to review</li>
+            <li>Lets your AI agent do the same through MCP (coming soon)</li>
             <li>Links back to the original thread on Reddit</li>
           </ul>
         </div>
         <div class="card dont">
           <h3>Never does</h3>
           <ul>
-            <li>Post, comment, vote or send messages for you</li>
+            <li>Post, comment, vote or send messages for you, through the app or any agent</li>
             <li>Bulk outreach or cross-posting similar content</li>
             <li>Profile users or infer sensitive traits</li>
             <li>Store usernames or author information</li>
